@@ -25,7 +25,7 @@ Vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, no dependen
 Clone the repo and open `index.html` directly in a browser — no build step required.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CartSave.git
+git clone https://github.com/MohamedabdulkadirA/CartSave.git
 cd CartSave
 open index.html
 ```
