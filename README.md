@@ -25,8 +25,8 @@ Vanilla HTML, CSS, and JavaScript — no frameworks, no build tools, no dependen
 Clone the repo and open `index.html` directly in a browser — no build step required.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cartsave.git
-cd cartsave
+git clone https://github.com/YOUR_USERNAME/CartSave.git
+cd CartSave
 open index.html
 ```
 
@@ -35,10 +35,6 @@ open index.html
 - Modal is marked up with `role="dialog"`, `aria-modal`, and `aria-labelledby` so screen readers correctly announce it as an interruption
 - Close button includes a descriptive `aria-label`, since its visible label ("X") isn't meaningful on its own
 - Semantic HTML, proper `lang` attribute, and page `<title>` included
-
-## A Bug Worth Mentioning
-
-Early on, the loading state and confirmation message were both wrapped in `setTimeout`, meaning the form stayed frozen on screen for several seconds after the user clicked submit — with zero feedback that anything had happened. The fix: only the *delayed* step (the confirmation) should be wrapped in `setTimeout`; the *immediate* UI change (swapping to a loading state) needed to run as a normal synchronous line, right away. It's a small but easy mistake to make when first learning how `setTimeout` actually works — it doesn't pause your code, it just schedules something for later while everything else keeps running.
 
 ## Possible Improvements
 
